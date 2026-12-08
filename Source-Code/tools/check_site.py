@@ -18,6 +18,10 @@ class Reader(HTMLParser):
         self.images=0
 
     def handle_starttag(self, tag, attrs):
+        assert tag in {"html","head","meta","title","link","script","body","a","aside","div","span","small",
+                       "form","input","nav","section","h1","h2","h3","ul","li","main","p","strong","table",
+                       "thead","tbody","tr","th","td","code","pre","label","select","option","figure",
+                       "figcaption","img","ol","button","footer"}, tag
         attrs=dict(attrs)
         if "id" in attrs:
             assert attrs["id"] not in self.ids, attrs["id"]

@@ -112,7 +112,7 @@ def api(path, clsname, archive):
         typ, desc = PARAMS.get(arg.arg, ("见源码", "此原始接口参数按该版本函数签名使用。"))
         records.append(dict(name=arg.arg, default="必填" if default is None else ast.unparse(default), type=typ, description=desc))
     archive.append(dict(source=path, class_name=clsname, line=method.lineno, parameters=records))
-    rows = [[f'<code>{e(r["name"])}</code>',f'<code>{e(r["default"])}</code>',e(r["type"]),r["description"]] for r in records]
+    rows = [[f'<code>{e(r["name"])}</code>',f'<code>{e(r["default"])}</code>',e(r["type"]),e(r["description"])] for r in records]
     signature = clsname+'('+', '.join(r['name']+('='+r['default'] if r['default']!='必填' else '') for r in records)+')'
     return '<h2 id="'+clsname+'">'+clsname+'</h2><p>'+source(path, method.lineno)+'</p>'+code(signature)+'<label class="param-tools">筛选参数 <input type="search" class="param-filter" placeholder="名称或功能"></label>'+table(["参数", "默认值", "类型", "含义与适用范围"],rows,"api-table")
 
@@ -238,7 +238,7 @@ equil.unfix("extcur0")
 # Only unfix coil circuits that actually exist in the configured MGRID.
 # Configure objectives/constraints, then optimize the equilibrium dependency graph.''')+'''<p>extcur0是Python的第0项，对应Fortran输入EXTCUR的第一项。它与等离子体总电流curtor不同；电流的实际物理解释需与MGRID中的电路线圈定义和归一化保持一致。直接修改裸数组与通过SIMSOPT DOF setter修改的缓存失效行为不应混淆。</p><p>这里只扩展参数接口，没有自动设定电流上下界、代价函数或线圈工程限制。需要匹配VMEC/SIMSOPT运行环境与可运行的input文件；从WOUT加载的对象按接口约定只读，不应据此声称可以反向优化原电流输入。</p>'''+table(["源码环节","链接"],[["DOF注册",source("SIMSOPT-lyh-OPTextcur/vmec.py",373)],["get_dofs / set_dofs",source("SIMSOPT-lyh-OPTextcur/vmec.py",453)]])+'''<p>该脚本的替换位置是兼容SIMSOPT包中的<code>simsopt/mhd/vmec.py</code>。本手册只说明当前接口能力，未运行新的free-boundary equilibrium或电流优化。</p>''')
     manifest=json.loads((ROOT/"Target-scan/manifest.json").read_text())
-    gallery='''<p>54组target：两种映射形式 × QO/pwO/PS × TO/PO/HO × 三个振幅。NFP=3、ι=0.7，129×129点，绘图包含两个端点。每图三列始终是η–α、中间坐标、raw Boozer；不平移、不取模、不scale、不周期复制。</p><p>每组调用归档SIMSOPT数值方法，并与归档DESC对应数值函数逐点核对；不调用equilibrium求解器。图中的B/Bref为demo值，OOPS用1−0.25cosη，LCForm用1+0.25cosη。颜色高低与实际源码demo保持一致。</p><div class="filters">'''
+    gallery='''<p>54组lyh维护版target：两种映射形式 × QO/pwO/PS × TO/PO/HO × 三个振幅。NFP=3、ι=0.7，129×129点，绘图包含两个端点。每图三列始终是η–α、中间坐标、raw Boozer；不平移、不取模、不scale、不周期复制。</p><p>每组调用归档SIMSOPT数值方法，并与归档DESC对应数值函数逐点核对；不调用equilibrium求解器。图中的B/Bref为demo值，OOPS用1−0.25cosη，LCForm用1+0.25cosη。颜色高低与实际源码demo保持一致。</p><div class="filters">'''
     for field,label,options in [("formulation","映射",["OOPS","LCForm"]),("stell_type","位型",["QO","pwO","PS"]),("topology","闭合方向",["TO","PO","HO"])]:
         gallery+='<label>'+label+'<select data-filter="'+field+'"><option value="">全部</option>'+''.join('<option>'+x+'</option>' for x in options)+'</select></label>'
     gallery+='</div><p id="gallery-count" role="status"></p><p><a href="manifest.json">完整参数清单 JSON</a> · <a href="scan.csv">扫参表 CSV</a> · <a href="generate_targets.py">生成脚本</a></p><div id="gallery">'
