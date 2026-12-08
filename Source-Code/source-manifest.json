@@ -1,0 +1,731 @@
+{
+  "repository": "Yihui-L/OOPS-docs",
+  "source_commit": "524dbb2",
+  "files": [
+    {
+      "path": "OOPS-DESC-lhq/__init__.py",
+      "sha256": "c8c7504f68ec1163c1aef0e013a13e02d4dfd398d97a47cc38b8d9afe63611e6",
+      "bytes": 4445
+    },
+    {
+      "path": "OOPS-DESC-lhq/__main__.py",
+      "sha256": "257366905640e8fc4113ca006dbde9fc4877998b594a2c3e68f4a76c8d267537",
+      "bytes": 2986
+    },
+    {
+      "path": "OOPS-DESC-lhq/_version.py",
+      "sha256": "eb797e491a5d16a97060fcdb9baafec9aa997595272c144043cf012d983b4448",
+      "bytes": 18435
+    },
+    {
+      "path": "OOPS-DESC-lhq/backend.py",
+      "sha256": "7360501ea62b46735dd65ed0bc76be7ccb6c4b674ef5aa51e5f58a32104818c3",
+      "bytes": 33567
+    },
+    {
+      "path": "OOPS-DESC-lhq/basis.py",
+      "sha256": "f8e1bfd113b14c52f37162b466388ef9a784a75c48d53a561b47a32466b9ebe3",
+      "bytes": 64008
+    },
+    {
+      "path": "OOPS-DESC-lhq/batching.py",
+      "sha256": "694684e3b9d343f1063892d8c03bc14b06d1c2725817dc13a27677b60a9d8bd6",
+      "bytes": 19574
+    },
+    {
+      "path": "OOPS-DESC-lhq/coils.py",
+      "sha256": "acc1ad82b2773985b76f164e6ab97a964d7ec5a8fbb736c754886bb8b6e53f23",
+      "bytes": 136102
+    },
+    {
+      "path": "OOPS-DESC-lhq/compat.py",
+      "sha256": "c2a946af086ab344a05450cf492d4de3a9eb6662ee0ab5190474b3b252bd7c66",
+      "bytes": 15261
+    },
+    {
+      "path": "OOPS-DESC-lhq/compute/__init__.py",
+      "sha256": "18bc75349bd1618c02e60d2625673909085614fe535b2aed521f9329aacd731c",
+      "bytes": 4288
+    },
+    {
+      "path": "OOPS-DESC-lhq/compute/_basis_vectors.py",
+      "sha256": "258c63e9c84d7b2b7b9afc6b7c6e13507903140cdcdfb5dc4a128fc99c5beb0d",
+      "bytes": 127381
+    },
+    {
+      "path": "OOPS-DESC-lhq/compute/_bootstrap.py",
+      "sha256": "9f9bc744e8e22d9d7a56a33461684f2b2852753635f27b689aba249cafd0a220",
+      "bytes": 15088
+    },
+    {
+      "path": "OOPS-DESC-lhq/compute/_core.py",
+      "sha256": "bd6b82dcfd1285a0ad4a42e6ee870ee422d40cd65808d8005e7f9e678faea300",
+      "bytes": 93339
+    },
+    {
+      "path": "OOPS-DESC-lhq/compute/_curve.py",
+      "sha256": "488cd9a5c4f7ce97686c48ff8b6a99e773f4b1cc4c7cf0199b53d997a3496ad2",
+      "bytes": 40034
+    },
+    {
+      "path": "OOPS-DESC-lhq/compute/_equil.py",
+      "sha256": "577189d278fadd7fcf4ae49e2d5229e0e11606db02bd0e0394ae6f6075c21f2c",
+      "bytes": 32939
+    },
+    {
+      "path": "OOPS-DESC-lhq/compute/_fast_ion.py",
+      "sha256": "7c2a9027f537204d29dc338eaec4d78b1b7c2556ab96e0c0e7792601a5fe6e9e",
+      "bytes": 16437
+    },
+    {
+      "path": "OOPS-DESC-lhq/compute/_field.py",
+      "sha256": "c9a32765d19c1948a3f5cdda7507885e3b73b3ff3376d17bb1c7f9da6f683d1f",
+      "bytes": 105816
+    },
+    {
+      "path": "OOPS-DESC-lhq/compute/_geometry.py",
+      "sha256": "47f56894760a10a193aa342d875e11cfad8a52f371ee6c6ea32fe39a36a89f4d",
+      "bytes": 37379
+    },
+    {
+      "path": "OOPS-DESC-lhq/compute/_metric.py",
+      "sha256": "2f94808a44a2d2578c37c19326d66ce96d94a831be0628a74de65ce6376ef1f1",
+      "bytes": 81812
+    },
+    {
+      "path": "OOPS-DESC-lhq/compute/_neoclassical.py",
+      "sha256": "2ce250e4e7f7c7b70cc60ec1f0e8cf82e3279b9770c6427181ca932435ec5c5b",
+      "bytes": 11345
+    },
+    {
+      "path": "OOPS-DESC-lhq/compute/_old.py",
+      "sha256": "7859b9cfe76081910f1f5981c0fe39f3b2706a70c63fcb23b2265227d3c1d1ec",
+      "bytes": 12848
+    },
+    {
+      "path": "OOPS-DESC-lhq/compute/_omnigenity.py",
+      "sha256": "e2ea324a64f0af7b9911bea2674e36e8d5fb073fd8bda07e92949fb5595333ad",
+      "bytes": 43870
+    },
+    {
+      "path": "OOPS-DESC-lhq/compute/_profiles.py",
+      "sha256": "22d73f06dc60819be9a112b89c93b273a336e6c3c9c7be0474ba9e953d0f79b4",
+      "bytes": 61118
+    },
+    {
+      "path": "OOPS-DESC-lhq/compute/_stability.py",
+      "sha256": "37775a99e6eecb68e193b31ab8dbbe7339dfe55534b9f2000904027913ff6587",
+      "bytes": 19067
+    },
+    {
+      "path": "OOPS-DESC-lhq/compute/_surface.py",
+      "sha256": "1b372149a7e6c31d9d0543d1d1d8f024838779579daa8623eedf8f9f72c1dee0",
+      "bytes": 6315
+    },
+    {
+      "path": "OOPS-DESC-lhq/compute/data_index.py",
+      "sha256": "fdff36f67ecb1d033d7b7c9179af52e965d6880451cac8f4baf6680115ab28cb",
+      "bytes": 12304
+    },
+    {
+      "path": "OOPS-DESC-lhq/compute/utils.py",
+      "sha256": "e888f93ca28ce5a563153d0f31d244ec5df42c0653c3fb968bc0cc3ad2d413a0",
+      "bytes": 25644
+    },
+    {
+      "path": "OOPS-DESC-lhq/continuation.py",
+      "sha256": "a056578dd60bddef794fe883bff564dbe22fe50fdd413279d639a2223b7d8027",
+      "bytes": 25573
+    },
+    {
+      "path": "OOPS-DESC-lhq/derivatives.py",
+      "sha256": "83f77cc8a7e1cf2a5c8395ba0e744ffdbe325b22bfa1465bc1d74169f977e165",
+      "bytes": 21274
+    },
+    {
+      "path": "OOPS-DESC-lhq/equilibrium/__init__.py",
+      "sha256": "807308d51123a50475e20387d0c15de0f5f6e6063fee2545dee48c0f0c9d652f",
+      "bytes": 136
+    },
+    {
+      "path": "OOPS-DESC-lhq/equilibrium/coords.py",
+      "sha256": "737b2057a48d4301fc5535e42d93ff6ad3bdc8fd9cc8587eeadc21c014e85bab",
+      "bytes": 25915
+    },
+    {
+      "path": "OOPS-DESC-lhq/equilibrium/equilibrium.py",
+      "sha256": "500ac2f1d6da950ef00591940e1c3836bf5c164ba8fbcca2f1fa232cc159d0eb",
+      "bytes": 95873
+    },
+    {
+      "path": "OOPS-DESC-lhq/equilibrium/initial_guess.py",
+      "sha256": "bd29d945ebb912031d5513aea2cdf5152d3f72447b59e958a1b118f257f84e40",
+      "bytes": 14210
+    },
+    {
+      "path": "OOPS-DESC-lhq/equilibrium/utils.py",
+      "sha256": "1e6e708f7e82a03f396ffb1fc1a5cf473ebb0d13299aefa96938d86d8b846bb1",
+      "bytes": 4706
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/ARIES-CS",
+      "sha256": "618da8bc5cea46503c60c29b12a95f9472d91e9ed06106aadbc3b4e55b186548",
+      "bytes": 9044
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/ARIES-CS_output.h5",
+      "sha256": "6cdfdddc8336b2a7683b71a92aa9a6969b2a7ebf5b8949e6739ef9aa9e3f1828",
+      "bytes": 1084793
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/ATF",
+      "sha256": "310c842eabb3738a692baad2fa44d669b2fc7cbb60d83156e7b092845d8fc016",
+      "bytes": 1553
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/ATF_output.h5",
+      "sha256": "67b8e253788b7a7088d512dbc3e57a7332416bac2585ac95a5501e3ba6816a8d",
+      "bytes": 685056
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/DSHAPE",
+      "sha256": "88bdfb72250aadb69efa33bec25bfa1096e95b4bf86e3c8e13139341b8ed7e80",
+      "bytes": 1035
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/DSHAPE_CURRENT",
+      "sha256": "232dbc6748b9d0733cf2ad8132be894561de3e10986a1881fe1548064f7a0e4f",
+      "bytes": 1226
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/DSHAPE_CURRENT_output.h5",
+      "sha256": "e88e3b901a4db02f3d33bcff559878ff4d44022ea9b77523a89e4318917317cc",
+      "bytes": 315800
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/DSHAPE_output.h5",
+      "sha256": "8b0cd0edeb9e5582dbcfbce8c05cdc593be4d2de42807e4cbf6f7a757d06c39f",
+      "bytes": 315800
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/ESTELL",
+      "sha256": "cb6decd37fc782ecb055d498e05f4a7e4cf0da6e3bd54fe6c7c4f0ce6610dff0",
+      "bytes": 4289
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/ESTELL_output.h5",
+      "sha256": "f9ad7ad4bd8c93930a44762cdf380a42d836dee63ca55831ec355f0f5d9a4447",
+      "bytes": 465578
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/HELIOTRON",
+      "sha256": "d002ee63647126a77d6dfd2cd454fea4351c84d753475aacff4bee73535b82c0",
+      "bytes": 988
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/HELIOTRON_output.h5",
+      "sha256": "22d31991e4e750811cba17879bdf8394d59e05492cec0a0f39e4cbdfc68ccae8",
+      "bytes": 466379
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/HSX",
+      "sha256": "12b8facaddba7f95971dd8c85752f38608a6fa292db1b5d527fd2ff2dd979ac0",
+      "bytes": 9351
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/HSX_output.h5",
+      "sha256": "05f026c6f7e5548740d5f8eca08409dc0b70d6d142de1eea663170d34530c180",
+      "bytes": 744948
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/NCSX",
+      "sha256": "2d3b7ea8d77346b127e44cbb0e3c72820850eef8cea140b3f8c684e40ec7072f",
+      "bytes": 19510
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/NCSX_output.h5",
+      "sha256": "68b5bb05ecd2673f74cb81b2fddb300c72b4c7034904a248e84071dcc75b19c2",
+      "bytes": 1096723
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/SOLOVEV",
+      "sha256": "e1abb915ecdfa46200faddb646dfc655e96eaf15ffac7868a851fb1a822f9507",
+      "bytes": 840
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/SOLOVEV_output.h5",
+      "sha256": "4f0bb0c2859c0e7993a7e88eac2092aee26a89ec55388fd4f04710aba5ee4226",
+      "bytes": 214448
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/W7-X",
+      "sha256": "e13562c02e4db76b8b45a07a349ac472b4737643e5184e78b6c04e6a135553ba",
+      "bytes": 34007
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/W7-X_output.h5",
+      "sha256": "044a524c997e1757be19b0148721dd2de01a8986d3d139bf1698c290c9ac1c58",
+      "bytes": 988356
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/WISTELL-A",
+      "sha256": "f9ea03b0652800333b2f3aed993b8a8dc841afb4653f3ab649f78694672199d2",
+      "bytes": 3081
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/WISTELL-A_output.h5",
+      "sha256": "3f487a1ce1ecda15fab134960c9b994bf46e47bb2762dd169f5fb6c2527462fb",
+      "bytes": 718737
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/__init__.py",
+      "sha256": "af308d64e043956011043588c37ccc30ade0fb129a5941529ca9852801bfdfc4",
+      "bytes": 2342
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/precise_QA.py",
+      "sha256": "0d48f7b71f146f7da73b1a8d1bbf3ed9cd9120d7b8daebf1335f0acd8b1d6ebc",
+      "bytes": 4679
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/precise_QA_output.h5",
+      "sha256": "bbf4bdd33ef4bf054069548b21e031c9c220706ad1f67732f551b4a5af2badd4",
+      "bytes": 1092529
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/precise_QH.py",
+      "sha256": "cbc13215daa0808c6c1897686b1cd5f75b3e32ef4a28be54b0fe29fd441090aa",
+      "bytes": 2799
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/precise_QH_output.h5",
+      "sha256": "10e92bfbf88a13b9b6ac1ab70502061a8e50498f949c6b7dbe1c639b5c68f87d",
+      "bytes": 1092601
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/reactor_QA.py",
+      "sha256": "05e27cb8bc237598c82bedeb9955b4c262a0011cd051ebe68fff565a0a8cbc18",
+      "bytes": 2522
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/reactor_QA_output.h5",
+      "sha256": "c869927c131eed6fffcefe135b0d3d4d5cede9eced2601ab85c58b72c8f6ee9f",
+      "bytes": 155116
+    },
+    {
+      "path": "OOPS-DESC-lhq/examples/regenerate_all_equilibria.py",
+      "sha256": "aeabb91a71168282a268f0b9ac42c9a68f2d4fd955bd1fa754104dcd7c25dcc6",
+      "bytes": 1670
+    },
+    {
+      "path": "OOPS-DESC-lhq/external/README.rst",
+      "sha256": "f88b8ebc1858f7d83908bc8a6cd4a549a0984743a35edfa5450fdb2d125fa23f",
+      "bytes": 683
+    },
+    {
+      "path": "OOPS-DESC-lhq/external/__init__.py",
+      "sha256": "dcf9b1523b256454c6021c96fc69e7a9b8c7d017168457be02b565189ae3004f",
+      "bytes": 99
+    },
+    {
+      "path": "OOPS-DESC-lhq/external/_terpsichore.py",
+      "sha256": "11eaa7387175e8cf228c1ec65611c49dcf15aea54e8aeae60138d99f43128aa9",
+      "bytes": 35059
+    },
+    {
+      "path": "OOPS-DESC-lhq/geometry/__init__.py",
+      "sha256": "31da91a2d24ff88e4341b8d70b545598d19f62b80a736603b3026cadc26aab29",
+      "bytes": 309
+    },
+    {
+      "path": "OOPS-DESC-lhq/geometry/core.py",
+      "sha256": "02f78488b9d59b9ffb51f83994cbe9cda7c2b6aea7c96aa210a1b7671bae3be9",
+      "bytes": 22169
+    },
+    {
+      "path": "OOPS-DESC-lhq/geometry/curve.py",
+      "sha256": "91509fc435641113973762d77c79d27f4e101e6ee3176939b9bfb6ced0ddfe45",
+      "bytes": 52804
+    },
+    {
+      "path": "OOPS-DESC-lhq/geometry/surface.py",
+      "sha256": "cc6790bf9c6475dc14cf21224c7cf5f8c9b20e18dd5b8876ac864503a193c3ab",
+      "bytes": 41572
+    },
+    {
+      "path": "OOPS-DESC-lhq/grid.py",
+      "sha256": "b3f19acce54ccc9eff8c761b725593f3d65c314de27747fbbece10e2ba8453b3",
+      "bytes": 77172
+    },
+    {
+      "path": "OOPS-DESC-lhq/input_reader.py",
+      "sha256": "81716ac8d0a1818fb71fbbf04b12f1dd0cc419d4acb5baae3239fc6d28fe1551",
+      "bytes": 65145
+    },
+    {
+      "path": "OOPS-DESC-lhq/integrals/__init__.py",
+      "sha256": "4e11cd7bf09d27e9341cfe087629a4460f2ef364ca8eb50177ce28922e6baca7",
+      "bytes": 608
+    },
+    {
+      "path": "OOPS-DESC-lhq/integrals/_bounce_utils.py",
+      "sha256": "b9c76622edb53b1533e6e82e93e7e43895f0a145bb22315ca38acd5aa9bd3c19",
+      "bytes": 29561
+    },
+    {
+      "path": "OOPS-DESC-lhq/integrals/_interp_utils.py",
+      "sha256": "099f2d4bc06feece86328ff8afd267fb8f25b243cbc549b4635df3efbcc76e27",
+      "bytes": 31856
+    },
+    {
+      "path": "OOPS-DESC-lhq/integrals/basis.py",
+      "sha256": "0d2a56c74ec831146e159142ec497176101a0d9b8a01fe165ef1c56d2c27b8b5",
+      "bytes": 28662
+    },
+    {
+      "path": "OOPS-DESC-lhq/integrals/bounce_integral.py",
+      "sha256": "d772d03d1b9f44db941ade9bcf969ddee237ba8039011df050ab431b454a6074",
+      "bytes": 57288
+    },
+    {
+      "path": "OOPS-DESC-lhq/integrals/quad_utils.py",
+      "sha256": "600563a4ca7a1f96f8f652143e7ff98ee3931a4b6c5a952fb0b4b24602e7dd61",
+      "bytes": 9485
+    },
+    {
+      "path": "OOPS-DESC-lhq/integrals/singularities.py",
+      "sha256": "a09e24ff56ac19c363ce0e29227bee7bfa3e1cd3371810dbf7760c3f029250fe",
+      "bytes": 40338
+    },
+    {
+      "path": "OOPS-DESC-lhq/integrals/surface_integral.py",
+      "sha256": "1549f1814d30d1b813e9d833fdfc5a8ce93f2f3c8001136571f6c2ee16de0cae",
+      "bytes": 29940
+    },
+    {
+      "path": "OOPS-DESC-lhq/interpolate.py",
+      "sha256": "62d2fa4a845f86adc49799025a7f549414dd9dbeaf0683fabaa0b0a4455c9b90",
+      "bytes": 533
+    },
+    {
+      "path": "OOPS-DESC-lhq/io/__init__.py",
+      "sha256": "61d18717615ea563463637ba257b7170113bf2616bad07e27abe9f4a5ae42297",
+      "bytes": 601
+    },
+    {
+      "path": "OOPS-DESC-lhq/io/ascii_io.py",
+      "sha256": "955d9391de4521bd2dc562fb5064854e2b8e789b2a3c02a3ad6d0a1a65bf897f",
+      "bytes": 8621
+    },
+    {
+      "path": "OOPS-DESC-lhq/io/core_io.py",
+      "sha256": "2aaf3648cbcc2c687ba56194942b8287258dd6631c1638a7fbeb32d41e827d40",
+      "bytes": 2772
+    },
+    {
+      "path": "OOPS-DESC-lhq/io/hdf5_io.py",
+      "sha256": "a4abff9d1545906af62ac258de2ef2df961a28ca639e9b2376ac19381d2a52ae",
+      "bytes": 14846
+    },
+    {
+      "path": "OOPS-DESC-lhq/io/optimizable_io.py",
+      "sha256": "6104574694ae77698415a64a60b8d43f5c5fb32237ebabd8e8f8c0d63cef6b3d",
+      "bytes": 12469
+    },
+    {
+      "path": "OOPS-DESC-lhq/io/pickle_io.py",
+      "sha256": "208aa5b93ee50bee285d888dd0d88fa0ae579d495c5162570361f846ddd698d3",
+      "bytes": 3547
+    },
+    {
+      "path": "OOPS-DESC-lhq/magnetic_fields/__init__.py",
+      "sha256": "d3ea04e4d532167642f41e99bffa9e3e8438eb7980f8f38e7fba2b47ab617882",
+      "bytes": 636
+    },
+    {
+      "path": "OOPS-DESC-lhq/magnetic_fields/_core.py",
+      "sha256": "e922e6ef319cebc512e7528cbed9ef4461f98117522428dae525eab2b0fdd951",
+      "bytes": 125499
+    },
+    {
+      "path": "OOPS-DESC-lhq/magnetic_fields/_current_potential.py",
+      "sha256": "ee0daedbcbd946b086f4dd7c901874a15c85cb2bfbbb1b72781d56eb8a7d97b1",
+      "bytes": 77974
+    },
+    {
+      "path": "OOPS-DESC-lhq/magnetic_fields/_dommaschk.py",
+      "sha256": "b3356e9113b40389606ee5e18836fa7da979d2ac39fa247c581b2456ba7e3734",
+      "bytes": 20000
+    },
+    {
+      "path": "OOPS-DESC-lhq/nestor.py",
+      "sha256": "7bc231ac27cf03f6bf654b684bc773387b076c55b13c14c63dda9bb529407c48",
+      "bytes": 41330
+    },
+    {
+      "path": "OOPS-DESC-lhq/objectives/__init__.py",
+      "sha256": "4d6955b391e042b7326a4170f5b6fb34b7ad118fa4e90f34d92223e046426b7f",
+      "bytes": 2498
+    },
+    {
+      "path": "OOPS-DESC-lhq/objectives/_bootstrap.py",
+      "sha256": "6d4e6abcc8244b69241b8cb94b6f70c2604891d6faa36a1f24926b8cb4cefb4b",
+      "bytes": 10545
+    },
+    {
+      "path": "OOPS-DESC-lhq/objectives/_coils.py",
+      "sha256": "fceadea84e67fca359245f31bd8a1f61fdac2944f0abbe45a791a7d6b691c253",
+      "bytes": 89112
+    },
+    {
+      "path": "OOPS-DESC-lhq/objectives/_equilibrium.py",
+      "sha256": "6658264f020906f60313b45c42c4c04b37b2f7cb64b1525c58e7b22b432dc638",
+      "bytes": 24381
+    },
+    {
+      "path": "OOPS-DESC-lhq/objectives/_fast_ion.py",
+      "sha256": "b31b17037c6fe2e8c26c96b96ef51b7e5782eee98481e01517524d90fb3e37cf",
+      "bytes": 15465
+    },
+    {
+      "path": "OOPS-DESC-lhq/objectives/_free_boundary.py",
+      "sha256": "83d334c2f9be94b221a7bb1f6cff99f4a870532f4243daa0f24164deefd2c7d3",
+      "bytes": 37723
+    },
+    {
+      "path": "OOPS-DESC-lhq/objectives/_generic.py",
+      "sha256": "26532b5110fca7acc1a01acfa770ecf2224e0d7b0876a7ffa2a7492aab472ef3",
+      "bytes": 21785
+    },
+    {
+      "path": "OOPS-DESC-lhq/objectives/_geometry.py",
+      "sha256": "c2877616cee457a618533e6b3026f1a8f2b43ccfbd4651a3fd5c748dab5daf11",
+      "bytes": 47636
+    },
+    {
+      "path": "OOPS-DESC-lhq/objectives/_neoclassical.py",
+      "sha256": "577ece379551d8e3cc4f754db4a36105c26b24faf940c3007551e57d39af7f4f",
+      "bytes": 15795
+    },
+    {
+      "path": "OOPS-DESC-lhq/objectives/_omnigenity.py",
+      "sha256": "724d828c760e607d14876c7a96a61ac976499297983db18f54a97c0310ac06f2",
+      "bytes": 50865
+    },
+    {
+      "path": "OOPS-DESC-lhq/objectives/_power_balance.py",
+      "sha256": "66c4c90d7418fd071d077b9fcea1b41b9d3e46157d8165f543de1b5684457c54",
+      "bytes": 10009
+    },
+    {
+      "path": "OOPS-DESC-lhq/objectives/_profiles.py",
+      "sha256": "f8a0ad8bec16436b304aa05f42c106fd7c4d4d0d7e12ccbdaa6ad04b8e8067d6",
+      "bytes": 17658
+    },
+    {
+      "path": "OOPS-DESC-lhq/objectives/_stability.py",
+      "sha256": "476cbf9d4c0cca40647c290760bb7a521065c46b146471ca873c3ef9fbaf37f1",
+      "bytes": 18338
+    },
+    {
+      "path": "OOPS-DESC-lhq/objectives/getters.py",
+      "sha256": "6ce5113ec80bb77766684f459c94e804fdcdc56b50b3ee2089141045430559ef",
+      "bytes": 12605
+    },
+    {
+      "path": "OOPS-DESC-lhq/objectives/linear_objectives.py",
+      "sha256": "4ee8a7761d7a897473f81f9ad133c3de9b5542bf920b3a413c4276de0339aa7e",
+      "bytes": 118258
+    },
+    {
+      "path": "OOPS-DESC-lhq/objectives/nae_utils.py",
+      "sha256": "7bb3d7f19013ff17f830f8307729fda619ed9fea8d54a4a076ac233a5333119c",
+      "bytes": 32886
+    },
+    {
+      "path": "OOPS-DESC-lhq/objectives/normalization.py",
+      "sha256": "467461eb698c1ca37c447e2d345d8b98c7285441dc0bd3db8d5fe4f91a364055",
+      "bytes": 3065
+    },
+    {
+      "path": "OOPS-DESC-lhq/objectives/objective_funs.py",
+      "sha256": "4a4ceab5aaf1249e1abbd6516d4846a858b390181f1ed51a93548670851f98f6",
+      "bytes": 63121
+    },
+    {
+      "path": "OOPS-DESC-lhq/objectives/utils.py",
+      "sha256": "eb7cd25aedb09cdf24f3054653af4fc775488b3516a61fccdab05a2a193f1e10",
+      "bytes": 17954
+    },
+    {
+      "path": "OOPS-DESC-lhq/optimizable.py",
+      "sha256": "1bf1346621329e7be060afce5959e4fd71966a11061a1b1ccea1601aafee372b",
+      "bytes": 7287
+    },
+    {
+      "path": "OOPS-DESC-lhq/optimize/__init__.py",
+      "sha256": "093cafd5953285f1c59e3ae1cee37c05ae0e3aae539aa49a34be2cb475928c00",
+      "bytes": 433
+    },
+    {
+      "path": "OOPS-DESC-lhq/optimize/_constraint_wrappers.py",
+      "sha256": "d7c0f1e71b0c29408fbf991acabdaac9e3aed6542c6614c9ac590a5598f65d2c",
+      "bytes": 51199
+    },
+    {
+      "path": "OOPS-DESC-lhq/optimize/_desc_wrappers.py",
+      "sha256": "432506b2d01972de4ffaa5aba3185d5eb5704cbe5f6c81ed43a0e3f3a186eacd",
+      "bytes": 17466
+    },
+    {
+      "path": "OOPS-DESC-lhq/optimize/_scipy_wrappers.py",
+      "sha256": "1dad9fe3aee4732266422738c13bf836014710ae56582e1e2d3f585df034faac",
+      "bytes": 28524
+    },
+    {
+      "path": "OOPS-DESC-lhq/optimize/aug_lagrangian.py",
+      "sha256": "88241c33a0eabe0f5c82cdd29aa4639ab2b55a6b0dae7891b2369b3ecfc3874b",
+      "bytes": 27479
+    },
+    {
+      "path": "OOPS-DESC-lhq/optimize/aug_lagrangian_ls.py",
+      "sha256": "f9dd0c870a02a0014f53caed8a93d3d8dbcd735b7489e14242d6623c957d8d86",
+      "bytes": 25396
+    },
+    {
+      "path": "OOPS-DESC-lhq/optimize/bound_utils.py",
+      "sha256": "a20ed7800187e22c821ce087312f60d338ef033acf0ef67f1fe788296032d557",
+      "bytes": 13000
+    },
+    {
+      "path": "OOPS-DESC-lhq/optimize/fmin_scalar.py",
+      "sha256": "5724eaaf375c73c5c613da2f7563597fca4ee90bc046258710d658a26cbcf129",
+      "bytes": 20028
+    },
+    {
+      "path": "OOPS-DESC-lhq/optimize/least_squares.py",
+      "sha256": "c6acc6e93f07f7eae6dc6984d34271a0d0000e5b369e4d9f5f3dde4d27a53c45",
+      "bytes": 18923
+    },
+    {
+      "path": "OOPS-DESC-lhq/optimize/optimizer.py",
+      "sha256": "395ea9623407b15ec18aead7bffa01ea111478f1e99e2a242cfe95e2d40b9550",
+      "bytes": 26482
+    },
+    {
+      "path": "OOPS-DESC-lhq/optimize/stochastic.py",
+      "sha256": "c4813d2383780ae22ec6831b4ced281d588337525c64a332019c844ccd7abee5",
+      "bytes": 5803
+    },
+    {
+      "path": "OOPS-DESC-lhq/optimize/tr_subproblems.py",
+      "sha256": "14f23253a0e202add28e06573c6243b93ff72445cce1df8310a846342c3f6d17",
+      "bytes": 17627
+    },
+    {
+      "path": "OOPS-DESC-lhq/optimize/utils.py",
+      "sha256": "f51c050910d3af4474907ea3f36478879b8b7e11f8f44c06febc26098bf463d2",
+      "bytes": 16585
+    },
+    {
+      "path": "OOPS-DESC-lhq/perturbations.py",
+      "sha256": "8daa2d4506e0ef21faf89b8b62293b85d4511231fd7d618574c35c4020460902",
+      "bytes": 27095
+    },
+    {
+      "path": "OOPS-DESC-lhq/plotting.py",
+      "sha256": "2e15abd17510f4e857f990c33adac80cb86d26faea9aa95d81040e195a55d152",
+      "bytes": 153684
+    },
+    {
+      "path": "OOPS-DESC-lhq/profiles.py",
+      "sha256": "0986a109e5ce0a2a6d505d08e8b91c8dc4e46d1a1f4500e6281b13f811694359",
+      "bytes": 49658
+    },
+    {
+      "path": "OOPS-DESC-lhq/random.py",
+      "sha256": "75cd94ce986e7d74e9de14dbca52ac4641b7a40c57d62324b0fc2a45393b6573",
+      "bytes": 7053
+    },
+    {
+      "path": "OOPS-DESC-lhq/transform.py",
+      "sha256": "42706aead2d4a2d2506ac6d9bcdbf6eb9c73effb465f88bb05010f622e157b26",
+      "bytes": 27787
+    },
+    {
+      "path": "OOPS-DESC-lhq/utils.py",
+      "sha256": "ea52bb1e8d0324d29c32c460be4a25359c2fa926bb89b287fd463e4424952337",
+      "bytes": 34791
+    },
+    {
+      "path": "OOPS-DESC-lhq/vmec.py",
+      "sha256": "25ccf881e2b87cb6785e8d7bd5a18c1d7be9fb8dc9318b63fa18eadb95aa0556",
+      "bytes": 77860
+    },
+    {
+      "path": "OOPS-DESC-lhq/vmec_utils.py",
+      "sha256": "c93f3072b01dc7724b39f6260d5573ac02ce7ec6f11e8c5601d806f6ae4d39c2",
+      "bytes": 35586
+    },
+    {
+      "path": "OOPS-DESC-lyh/_core.py",
+      "sha256": "67fada968c06c322d0cf164e8b05c1653695734899fec05c0b0fceb778006838",
+      "bytes": 140512
+    },
+    {
+      "path": "OOPS-DESC-lyh/_omnigenity-com.py",
+      "sha256": "c0cbf6375d518965d806409805f563c6338a935df1f56086fdc2a2e04e78b023",
+      "bytes": 54631
+    },
+    {
+      "path": "OOPS-DESC-lyh/_omnigenity-obj.py",
+      "sha256": "2afb9a00474df3d201918b2d1f722c45abe7cc959f6f94a5dbed95189cb78527",
+      "bytes": 61944
+    },
+    {
+      "path": "OOPS-DESC-lyh/plotting.py",
+      "sha256": "89429333834c3d7331484e2adb0b125dc523844a364731d6220f47018456f521",
+      "bytes": 165777
+    },
+    {
+      "path": "OOPS-SIMSOPT-lhq/README.md",
+      "sha256": "39627e525b4ae40c42a874bac6eb264ed01c50380ad8c56b94e9fb23e1d9fc54",
+      "bytes": 1440
+    },
+    {
+      "path": "OOPS-SIMSOPT-lhq/example/PO_Driven.py",
+      "sha256": "26891eb8638297092855006ff7ed69012a97d2ae3da5e6a69033f6ecb1c158de",
+      "bytes": 1962
+    },
+    {
+      "path": "OOPS-SIMSOPT-lhq/example/inputs/input.nfp2_QA",
+      "sha256": "86d01b5463bdf08917b6a2238e586193dd93ae7469891f69484308331d382fd2",
+      "bytes": 960
+    },
+    {
+      "path": "OOPS-SIMSOPT-lhq/example/wout_PO_aspect6d5_iota0d76_BV1T.nc",
+      "sha256": "f255f5df4fcb14414dad478548d0102002915ffdebcac166f793683c5c1d3385",
+      "bytes": 5496852
+    },
+    {
+      "path": "OOPS-SIMSOPT-lhq/oops_simsopt/__init__.py",
+      "sha256": "e7a1f808c4319ee09f2d73f670eda7fee5a2a1d3021ce1f702e65267b80ea60c",
+      "bytes": 90
+    },
+    {
+      "path": "OOPS-SIMSOPT-lhq/oops_simsopt/mapping.py",
+      "sha256": "da9963e216995711955267e7161d874c0fad5ce4f314c9c8e16776682d23f002",
+      "bytes": 30987
+    },
+    {
+      "path": "OOPS-SIMSOPT-lyh/mapping.py",
+      "sha256": "319de25412281fdb6c6e29759fa9cd0775f2b70c665dd140123a031ea224c471",
+      "bytes": 57219
+    },
+    {
+      "path": "SIMSOPT-lyh-OPTextcur/vmec.py",
+      "sha256": "1c1b7f03be50561fb4bbf1699fb4acd5630047138e2970c6c9bd05463aa50a76",
+      "bytes": 41871
+    }
+  ]
+}

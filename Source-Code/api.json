@@ -1,0 +1,649 @@
+[
+  {
+    "source": "OOPS-DESC-lyh/_core.py",
+    "class_name": "OmnigenousFieldOOPS",
+    "line": 3275,
+    "parameters": [
+      {
+        "name": "S_len",
+        "default": "1",
+        "type": "int",
+        "description": "S系数数量；与S_list长度匹配。"
+      },
+      {
+        "name": "D_len",
+        "default": "1",
+        "type": "int",
+        "description": "D系数数量；与D_list长度匹配。默认D不使用这些系数，需自定义D_func才产生依赖。"
+      },
+      {
+        "name": "NFP",
+        "default": "1",
+        "type": "int",
+        "description": "磁场周期数；应与equilibrium一致。Boozer环向一个场周期为2π/NFP。"
+      },
+      {
+        "name": "helicity",
+        "default": "(0, 1)",
+        "type": "tuple[int,int]",
+        "description": "(M,N)：TO=(1,0)，PO=(0,1)，HO=(1,1)。遵循本版本的映射约定，勿与另一形式的螺旋方向直接等同。"
+      },
+      {
+        "name": "S_list",
+        "default": "None",
+        "type": "array / None",
+        "description": "S的系数；None初始化为零。QO/pwO有效。"
+      },
+      {
+        "name": "D_list",
+        "default": "None",
+        "type": "array / None",
+        "description": "D_func(x,D_list)的参数；None初始化为零。QO/pwO有效，默认D=π−x忽略它。"
+      },
+      {
+        "name": "S_func",
+        "default": "None",
+        "type": "callable / None",
+        "description": "OOPS签名S_func(y,S_list)；LCForm签名S_func(x,y,S_list)。None选默认正弦函数集。"
+      },
+      {
+        "name": "D_func",
+        "default": "None",
+        "type": "callable / None",
+        "description": "D_func(x,D_list)，输入x∈[0,π]。OOPS用|η|自动补全偶函数；LCForm折叠η的另一半。"
+      },
+      {
+        "name": "P_len",
+        "default": "1",
+        "type": "int",
+        "description": "仅OOPS-pwO使用；默认P要求为1，自定义P可配置多个系数。"
+      },
+      {
+        "name": "P_list",
+        "default": "None",
+        "type": "array / None",
+        "description": "OOPS-pwO的P_func(η,P_list)参数；默认只有p=P_list[0]。"
+      },
+      {
+        "name": "P_func",
+        "default": "None",
+        "type": "callable / None",
+        "description": "P_func(η,P_list)在带符号的整个η域上计算，不能先取绝对值。None选默认η*映射。"
+      },
+      {
+        "name": "F_len",
+        "default": "1",
+        "type": "int",
+        "description": "PS的F系数数量。"
+      },
+      {
+        "name": "F_list",
+        "default": "None",
+        "type": "array / None",
+        "description": "F_func(α,F_list)参数；PS有效。"
+      },
+      {
+        "name": "F_func",
+        "default": "None",
+        "type": "callable / None",
+        "description": "F_func(α,F_list)，α∈[0,2π)。None为正弦函数集。"
+      },
+      {
+        "name": "stell_type",
+        "default": "'QO'",
+        "type": "str",
+        "description": "'QO'、'pwO'或'PS'，不区分大小写。QO指omnigenity，不是DESC内置OmnigenousField。"
+      },
+      {
+        "name": "xpoint",
+        "default": "None",
+        "type": "float / None",
+        "description": "仅pwO必填。OOPS：0<xpoint≤π，η∈[−xpoint,xpoint]；LCForm：0<xpoint<π，η∈[xpoint,2π−xpoint]。单位rad。不检查用户D与xpoint的物理自洽。"
+      },
+      {
+        "name": "fit_type",
+        "default": "'2D'",
+        "type": "str",
+        "description": "'1D'固定η采样、仅分解α；'2D'对α和η进行二维分析。只控制目标函数，不改变field mapping。"
+      }
+    ]
+  },
+  {
+    "source": "OOPS-DESC-lyh/_core.py",
+    "class_name": "OmnigenousFieldLCForm",
+    "line": 3760,
+    "parameters": [
+      {
+        "name": "S_len",
+        "default": "1",
+        "type": "int",
+        "description": "S系数数量；与S_list长度匹配。"
+      },
+      {
+        "name": "D_len",
+        "default": "1",
+        "type": "int",
+        "description": "D系数数量；与D_list长度匹配。默认D不使用这些系数，需自定义D_func才产生依赖。"
+      },
+      {
+        "name": "NFP",
+        "default": "1",
+        "type": "int",
+        "description": "磁场周期数；应与equilibrium一致。Boozer环向一个场周期为2π/NFP。"
+      },
+      {
+        "name": "helicity",
+        "default": "(0, 1)",
+        "type": "tuple[int,int]",
+        "description": "(M,N)：TO=(1,0)，PO=(0,1)，HO=(1,1)。遵循本版本的映射约定，勿与另一形式的螺旋方向直接等同。"
+      },
+      {
+        "name": "S_list",
+        "default": "None",
+        "type": "array / None",
+        "description": "S的系数；None初始化为零。QO/pwO有效。"
+      },
+      {
+        "name": "D_list",
+        "default": "None",
+        "type": "array / None",
+        "description": "D_func(x,D_list)的参数；None初始化为零。QO/pwO有效，默认D=π−x忽略它。"
+      },
+      {
+        "name": "S_func",
+        "default": "None",
+        "type": "callable / None",
+        "description": "OOPS签名S_func(y,S_list)；LCForm签名S_func(x,y,S_list)。None选默认正弦函数集。"
+      },
+      {
+        "name": "D_func",
+        "default": "None",
+        "type": "callable / None",
+        "description": "D_func(x,D_list)，输入x∈[0,π]。OOPS用|η|自动补全偶函数；LCForm折叠η的另一半。"
+      },
+      {
+        "name": "F_len",
+        "default": "1",
+        "type": "int",
+        "description": "PS的F系数数量。"
+      },
+      {
+        "name": "F_list",
+        "default": "None",
+        "type": "array / None",
+        "description": "F_func(α,F_list)参数；PS有效。"
+      },
+      {
+        "name": "F_func",
+        "default": "None",
+        "type": "callable / None",
+        "description": "F_func(α,F_list)，α∈[0,2π)。None为正弦函数集。"
+      },
+      {
+        "name": "stell_type",
+        "default": "'QO'",
+        "type": "str",
+        "description": "'QO'、'pwO'或'PS'，不区分大小写。QO指omnigenity，不是DESC内置OmnigenousField。"
+      },
+      {
+        "name": "xpoint",
+        "default": "None",
+        "type": "float / None",
+        "description": "仅pwO必填。OOPS：0<xpoint≤π，η∈[−xpoint,xpoint]；LCForm：0<xpoint<π，η∈[xpoint,2π−xpoint]。单位rad。不检查用户D与xpoint的物理自洽。"
+      },
+      {
+        "name": "fit_type",
+        "default": "'2D'",
+        "type": "str",
+        "description": "'1D'固定η采样、仅分解α；'2D'对α和η进行二维分析。只控制目标函数，不改变field mapping。"
+      }
+    ]
+  },
+  {
+    "source": "OOPS-DESC-lyh/_omnigenity-obj.py",
+    "class_name": "OmnigenityHarmonics",
+    "line": 1074,
+    "parameters": [
+      {
+        "name": "eq",
+        "default": "必填",
+        "type": "Equilibrium",
+        "description": "DESC平衡对象，iota在目标磁面由eq.compute得到。"
+      },
+      {
+        "name": "field",
+        "default": "必填",
+        "type": "target object",
+        "description": "上述OmnigenousFieldOOPS或OmnigenousFieldLCForm。"
+      },
+      {
+        "name": "field_type",
+        "default": "'desc'",
+        "type": "str",
+        "description": "使用本集合时显式设'oops'或'lcform'，应匹配field的类。默认'desc'是原生DESC形式。"
+      },
+      {
+        "name": "target",
+        "default": "None",
+        "type": "array / None",
+        "description": "非对称谱系数的目标；未给target与bounds时设为0。"
+      },
+      {
+        "name": "bounds",
+        "default": "None",
+        "type": "tuple / None",
+        "description": "目标残差的上下限；通常使用target=0。"
+      },
+      {
+        "name": "weight",
+        "default": "1",
+        "type": "float / array",
+        "description": "目标权重，在DESC目标框架中应用。"
+      },
+      {
+        "name": "normalize",
+        "default": "True",
+        "type": "bool",
+        "description": "启用DESC的物理尺度归一化；不重新缩放坐标。"
+      },
+      {
+        "name": "normalize_target",
+        "default": "True",
+        "type": "bool",
+        "description": "按框架约定归一化target或bounds。"
+      },
+      {
+        "name": "loss_function",
+        "default": "None",
+        "type": "callable / None",
+        "description": "None保留系数残差向量；自定义函数可能改变残差聚合。"
+      },
+      {
+        "name": "deriv_mode",
+        "default": "'auto'",
+        "type": "str",
+        "description": "DESC导数模式，auto由框架选择。"
+      },
+      {
+        "name": "eq_grid",
+        "default": "None",
+        "type": "Grid / None",
+        "description": "计算平衡Boozer谱的网格，sym=False；本目标取最外磁面。"
+      },
+      {
+        "name": "field_grid",
+        "default": "None",
+        "type": "Grid / None",
+        "description": "α/η计算网格，sym=False；pwO在此网格中选子区间，过疏可能无有效点。"
+      },
+      {
+        "name": "M_booz",
+        "default": "None",
+        "type": "int / None",
+        "description": "DESC Boozer变换极向截断，默认2*eq.M。"
+      },
+      {
+        "name": "N_booz",
+        "default": "None",
+        "type": "int / None",
+        "description": "DESC Boozer变换环向截断，默认2*eq.N。"
+      },
+      {
+        "name": "M_harmonics",
+        "default": "None",
+        "type": "int / None",
+        "description": "α方向非对称模截断；默认从field_grid推导。"
+      },
+      {
+        "name": "N_harmonics",
+        "default": "None",
+        "type": "int / None",
+        "description": "η方向二维傅立叶截断；1D不使用这一截断。"
+      },
+      {
+        "name": "eq_fixed",
+        "default": "False",
+        "type": "bool",
+        "description": "True只优化field；不能与field_fixed同时为True。"
+      },
+      {
+        "name": "field_fixed",
+        "default": "False",
+        "type": "bool",
+        "description": "True固定mapping，优化equilibrium；这是固定target边界优化的常用设置。"
+      },
+      {
+        "name": "name",
+        "default": "'omnigenity_harmonics'",
+        "type": "str",
+        "description": "目标显示名。"
+      },
+      {
+        "name": "jac_chunk_size",
+        "default": "None",
+        "type": "int / None",
+        "description": "JAX Jacobian分块设置，影响内存与速度。"
+      }
+    ]
+  },
+  {
+    "source": "OOPS-SIMSOPT-lyh/mapping.py",
+    "class_name": "OOPSMappingOmnigenity",
+    "line": 1187,
+    "parameters": [
+      {
+        "name": "boozer",
+        "default": "必填",
+        "type": "Boozer",
+        "description": "现有equilibrium的Boozer对象。iota、NFP和B谱来自该对象，不作为新目标参数传入。"
+      },
+      {
+        "name": "s",
+        "default": "必填",
+        "type": "float / iterable",
+        "description": "归一化环向磁通s∈[0,1]。代码选择VMEC半网格最近磁面，并去重排序。DESC对应ρ=√s。"
+      },
+      {
+        "name": "helicity_m",
+        "default": "必填",
+        "type": "int",
+        "description": "映射M；TO=1、PO=0、HO=1。"
+      },
+      {
+        "name": "helicity_n",
+        "default": "必填",
+        "type": "int",
+        "description": "映射N；TO=0、PO=1、HO=1。"
+      },
+      {
+        "name": "S_len",
+        "default": "1",
+        "type": "int",
+        "description": "S系数数量；与S_list长度匹配。"
+      },
+      {
+        "name": "D_len",
+        "default": "1",
+        "type": "int",
+        "description": "D系数数量；与D_list长度匹配。默认D不使用这些系数，需自定义D_func才产生依赖。"
+      },
+      {
+        "name": "P_len",
+        "default": "1",
+        "type": "int",
+        "description": "仅OOPS-pwO使用；默认P要求为1，自定义P可配置多个系数。"
+      },
+      {
+        "name": "F_len",
+        "default": "1",
+        "type": "int",
+        "description": "PS的F系数数量。"
+      },
+      {
+        "name": "S_list",
+        "default": "None",
+        "type": "array / None",
+        "description": "S的系数；None初始化为零。QO/pwO有效。"
+      },
+      {
+        "name": "D_list",
+        "default": "None",
+        "type": "array / None",
+        "description": "D_func(x,D_list)的参数；None初始化为零。QO/pwO有效，默认D=π−x忽略它。"
+      },
+      {
+        "name": "P_list",
+        "default": "None",
+        "type": "array / None",
+        "description": "OOPS-pwO的P_func(η,P_list)参数；默认只有p=P_list[0]。"
+      },
+      {
+        "name": "F_list",
+        "default": "None",
+        "type": "array / None",
+        "description": "F_func(α,F_list)参数；PS有效。"
+      },
+      {
+        "name": "S_func",
+        "default": "None",
+        "type": "callable / None",
+        "description": "OOPS签名S_func(y,S_list)；LCForm签名S_func(x,y,S_list)。None选默认正弦函数集。"
+      },
+      {
+        "name": "D_func",
+        "default": "None",
+        "type": "callable / None",
+        "description": "D_func(x,D_list)，输入x∈[0,π]。OOPS用|η|自动补全偶函数；LCForm折叠η的另一半。"
+      },
+      {
+        "name": "P_func",
+        "default": "None",
+        "type": "callable / None",
+        "description": "P_func(η,P_list)在带符号的整个η域上计算，不能先取绝对值。None选默认η*映射。"
+      },
+      {
+        "name": "F_func",
+        "default": "None",
+        "type": "callable / None",
+        "description": "F_func(α,F_list)，α∈[0,2π)。None为正弦函数集。"
+      },
+      {
+        "name": "stell_type",
+        "default": "'QO'",
+        "type": "str",
+        "description": "'QO'、'pwO'或'PS'，不区分大小写。QO指omnigenity，不是DESC内置OmnigenousField。"
+      },
+      {
+        "name": "xpoint",
+        "default": "None",
+        "type": "float / None",
+        "description": "仅pwO必填。OOPS：0<xpoint≤π，η∈[−xpoint,xpoint]；LCForm：0<xpoint<π，η∈[xpoint,2π−xpoint]。单位rad。不检查用户D与xpoint的物理自洽。"
+      },
+      {
+        "name": "nphi",
+        "default": "100",
+        "type": "int",
+        "description": "η方向采样点数；不是Boozer截断阶数。"
+      },
+      {
+        "name": "nalpha",
+        "default": "100",
+        "type": "int",
+        "description": "α方向采样点数；采样必须解析保留的傅立叶模。"
+      },
+      {
+        "name": "mpol",
+        "default": "30",
+        "type": "int",
+        "description": "本映射目标保留α模m=1,…,mpol−1；不同于Boozer构造时的mpol。"
+      },
+      {
+        "name": "ntor",
+        "default": "30",
+        "type": "int",
+        "description": "二维目标η方向模截断；fit_type='1D'中不参与α分解。"
+      },
+      {
+        "name": "fit_type",
+        "default": "'2D'",
+        "type": "str",
+        "description": "'1D'固定η采样、仅分解α；'2D'对α和η进行二维分析。只控制目标函数，不改变field mapping。"
+      },
+      {
+        "name": "plot",
+        "default": "True",
+        "type": "bool",
+        "description": "在J()计算时输出demo target与当前equilibrium图；频繁优化可设False。"
+      },
+      {
+        "name": "plot_filename",
+        "default": "'processing_si={si}.png'",
+        "type": "str",
+        "description": "输出图文件名，可含{si}磁面序号占位符。"
+      },
+      {
+        "name": "zeta_shift",
+        "default": "0.0",
+        "type": "float",
+        "description": "QO/pwO的raw Boozer环向角加性偏移，单位rad，实际参与J()采样，默认0。当前PS分支不使用此参数。"
+      },
+      {
+        "name": "theta_shift",
+        "default": "0.0",
+        "type": "float",
+        "description": "QO/pwO的raw Boozer极向角加性偏移，单位rad，实际参与J()采样，默认0。当前PS分支不使用此参数。"
+      }
+    ]
+  },
+  {
+    "source": "OOPS-SIMSOPT-lyh/mapping.py",
+    "class_name": "LCFormMappingOmnigenity",
+    "line": 1401,
+    "parameters": [
+      {
+        "name": "boozer",
+        "default": "必填",
+        "type": "Boozer",
+        "description": "现有equilibrium的Boozer对象。iota、NFP和B谱来自该对象，不作为新目标参数传入。"
+      },
+      {
+        "name": "s",
+        "default": "必填",
+        "type": "float / iterable",
+        "description": "归一化环向磁通s∈[0,1]。代码选择VMEC半网格最近磁面，并去重排序。DESC对应ρ=√s。"
+      },
+      {
+        "name": "helicity_m",
+        "default": "必填",
+        "type": "int",
+        "description": "映射M；TO=1、PO=0、HO=1。"
+      },
+      {
+        "name": "helicity_n",
+        "default": "必填",
+        "type": "int",
+        "description": "映射N；TO=0、PO=1、HO=1。"
+      },
+      {
+        "name": "S_len",
+        "default": "1",
+        "type": "int",
+        "description": "S系数数量；与S_list长度匹配。"
+      },
+      {
+        "name": "D_len",
+        "default": "1",
+        "type": "int",
+        "description": "D系数数量；与D_list长度匹配。默认D不使用这些系数，需自定义D_func才产生依赖。"
+      },
+      {
+        "name": "F_len",
+        "default": "1",
+        "type": "int",
+        "description": "PS的F系数数量。"
+      },
+      {
+        "name": "S_list",
+        "default": "None",
+        "type": "array / None",
+        "description": "S的系数；None初始化为零。QO/pwO有效。"
+      },
+      {
+        "name": "D_list",
+        "default": "None",
+        "type": "array / None",
+        "description": "D_func(x,D_list)的参数；None初始化为零。QO/pwO有效，默认D=π−x忽略它。"
+      },
+      {
+        "name": "F_list",
+        "default": "None",
+        "type": "array / None",
+        "description": "F_func(α,F_list)参数；PS有效。"
+      },
+      {
+        "name": "S_func",
+        "default": "None",
+        "type": "callable / None",
+        "description": "OOPS签名S_func(y,S_list)；LCForm签名S_func(x,y,S_list)。None选默认正弦函数集。"
+      },
+      {
+        "name": "D_func",
+        "default": "None",
+        "type": "callable / None",
+        "description": "D_func(x,D_list)，输入x∈[0,π]。OOPS用|η|自动补全偶函数；LCForm折叠η的另一半。"
+      },
+      {
+        "name": "F_func",
+        "default": "None",
+        "type": "callable / None",
+        "description": "F_func(α,F_list)，α∈[0,2π)。None为正弦函数集。"
+      },
+      {
+        "name": "stell_type",
+        "default": "'QO'",
+        "type": "str",
+        "description": "'QO'、'pwO'或'PS'，不区分大小写。QO指omnigenity，不是DESC内置OmnigenousField。"
+      },
+      {
+        "name": "xpoint",
+        "default": "None",
+        "type": "float / None",
+        "description": "仅pwO必填。OOPS：0<xpoint≤π，η∈[−xpoint,xpoint]；LCForm：0<xpoint<π，η∈[xpoint,2π−xpoint]。单位rad。不检查用户D与xpoint的物理自洽。"
+      },
+      {
+        "name": "nphi",
+        "default": "100",
+        "type": "int",
+        "description": "η方向采样点数；不是Boozer截断阶数。"
+      },
+      {
+        "name": "nalpha",
+        "default": "100",
+        "type": "int",
+        "description": "α方向采样点数；采样必须解析保留的傅立叶模。"
+      },
+      {
+        "name": "mpol",
+        "default": "30",
+        "type": "int",
+        "description": "本映射目标保留α模m=1,…,mpol−1；不同于Boozer构造时的mpol。"
+      },
+      {
+        "name": "ntor",
+        "default": "30",
+        "type": "int",
+        "description": "二维目标η方向模截断；fit_type='1D'中不参与α分解。"
+      },
+      {
+        "name": "fit_type",
+        "default": "'2D'",
+        "type": "str",
+        "description": "'1D'固定η采样、仅分解α；'2D'对α和η进行二维分析。只控制目标函数，不改变field mapping。"
+      },
+      {
+        "name": "plot",
+        "default": "True",
+        "type": "bool",
+        "description": "在J()计算时输出demo target与当前equilibrium图；频繁优化可设False。"
+      },
+      {
+        "name": "plot_filename",
+        "default": "'processing_si={si}.png'",
+        "type": "str",
+        "description": "输出图文件名，可含{si}磁面序号占位符。"
+      },
+      {
+        "name": "zeta_shift",
+        "default": "0.0",
+        "type": "float",
+        "description": "QO/pwO的raw Boozer环向角加性偏移，单位rad，实际参与J()采样，默认0。当前PS分支不使用此参数。"
+      },
+      {
+        "name": "theta_shift",
+        "default": "0.0",
+        "type": "float",
+        "description": "QO/pwO的raw Boozer极向角加性偏移，单位rad，实际参与J()采样，默认0。当前PS分支不使用此参数。"
+      }
+    ]
+  }
+]

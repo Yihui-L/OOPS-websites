@@ -1,0 +1,29 @@
+.document-meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.3rem 1rem;color:#666;font-size:.85rem}
+.chapter-index{padding-block:.8rem;border-block:1px solid #e1e4e5;margin:1.25rem 0}
+.chapter-index h2{margin:0 0 .5rem}
+.chapter-index ul{columns:2;list-style:none;margin:0;padding:0}
+.chapter-index li{break-inside:avoid;padding:.22rem 0}
+.chapter{padding:1.4rem 0 2rem;border-bottom:1px solid #e1e4e5;min-width:0;scroll-margin-top:.8rem}
+.chapter h1{margin:0 0 1rem}.chapter h2{margin:1.65rem 0 .7rem}.chapter h3{font-size:1.18rem;margin:1.45rem 0 .65rem}
+.chapter p,.chapter li{line-height:1.65}
+.chapter img{display:block;max-width:100%;height:auto;margin:1.3rem auto}
+.chapter blockquote{border-left:4px solid #2980b9;padding:.4rem 1rem;background:#e7f2fa;margin:1rem 0}
+.chapter code{font:85%/1.5 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+.chapter pre{margin:1rem 0;overflow:auto;background:#323232;color:white;padding:1rem;border-inline-start:4px solid #4b006e}
+.chapter pre code{overflow-wrap:normal}
+.table-scroll,.equation{overflow:auto;max-width:100%;margin:1rem 0}
+.equation{padding:1rem .6rem;border-left:4px solid #4b006e;background:#f3f6f6}
+.equation math{min-width:max-content;margin:auto}
+table{width:100%;border-collapse:collapse;font-size:.9rem;font-variant-numeric:tabular-nums}
+th,td{padding:.55rem .7rem;border:1px solid #e1e4e5;text-align:start;vertical-align:top;overflow-wrap:anywhere}
+tbody tr:nth-child(odd){background:#f3f6f6}
+.parameters{min-width:720px;table-layout:fixed}
+.parameters th:first-child{width:28%}.parameters th:nth-child(2),.parameters th:nth-child(3){width:12%}
+td small{display:block;color:#666}td p{margin:.3rem 0}
+.param-tools{display:flex;align-items:end;flex-wrap:wrap;gap:.75rem 1rem}
+.param-tools label{display:grid;gap:.25rem;font-size:.9rem}
+.param-tools input,.param-tools select{font:inherit;max-width:100%;padding:.4rem;border:1px solid #999;border-radius:3px}
+.param-count,footer{font-size:.85rem;color:#666}footer{padding-block:1rem}
+[hidden]{display:none!important}
+@media(max-width:560px){.chapter-index ul{columns:1}.chapter{padding-block:1rem}}
+@media print{.param-tools,.chapter-index{display:none}.parameters{min-width:0}.chapter{break-before:page}.table-scroll{overflow:visible}}

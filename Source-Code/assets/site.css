@@ -1,0 +1,26 @@
+.book-document{width:100%;min-width:0}
+.book-document>p{line-height:1.65}
+.book-document h3{font-size:1.1rem}
+.book-document pre{max-width:100%;overflow:auto;background:#323232;color:#fff;padding:1rem;border-left:4px solid #4b006e;font:13px/1.65 ui-monospace,Menlo,monospace}
+.book-document code{font-family:ui-monospace,Menlo,monospace;font-size:.86em;overflow-wrap:anywhere}
+.book-document pre code{font-size:inherit;overflow-wrap:normal}
+.api-table{min-width:700px;table-layout:fixed}
+.api-table th:nth-child(1){width:17%}.api-table th:nth-child(2){width:18%}.api-table th:nth-child(3){width:18%}
+.table-scroll{width:100%;overflow-x:auto}
+.param-tools{margin:1rem 0;display:flex;gap:.75rem;align-items:center}
+.param-tools input{font:inherit;padding:.35rem .5rem;min-width:0}
+.filters{display:flex;gap:1rem;flex-wrap:wrap;margin:1.25rem 0;padding:1rem 0;border-block:1px solid #e1e4e5}
+.filters label{display:flex;gap:.5rem;align-items:center;font-size:.9rem}
+.filters select{font:inherit;padding:.35rem .5rem;border:1px solid #aaa;background:#fff;border-radius:3px}
+figure{margin:1.6rem 0 2.5rem;padding:0 0 1.5rem;border-bottom:1px solid #e1e4e5}
+figcaption{font-weight:700;margin:0 0 .75rem}
+figure img{width:100%;height:auto;display:block;background:white}
+figure p{font-size:.85rem;margin:.5rem 0!important}
+#gallery-count{color:#666}
+.book-query button{font:inherit;padding:.45rem .75rem;border:1px solid #888;border-radius:3px;background:white;color:#404040}
+dialog{max-width:96vw;width:1500px;padding:2.5rem .75rem .75rem;border:1px solid #666;border-radius:4px}
+dialog::backdrop{background:rgb(0 0 0 / .65)}
+dialog img{display:block;width:100%;height:auto}
+dialog button{position:absolute;right:.5rem;top:.2rem;border:0;background:white;font:26px/1.2 Arial;cursor:pointer;padding:.2rem .5rem}
+#book-matches li{margin-bottom:1.25rem}
+@media(max-width:768px){.book-document{padding:1.3rem}.book-document h1{overflow-wrap:anywhere}.param-tools{align-items:start;flex-wrap:wrap}.book-toc section:last-child ul{display:block}}
